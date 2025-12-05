@@ -1,0 +1,48 @@
+/* Custom Cursor Styles */
+
+/* 
+  OPTION 1: Custom cursor images (currently commented out)
+  To use custom images:
+  1. Add your cursor images to public/assets/ (cursor.png, cursor-pointer.png, cursor-text.png)
+  2. Uncomment the section below
+  3. Comment out OPTION 2
+*/
+
+
+* {
+  cursor: url('/assets/cursor.png') 16 16, auto;
+}
+
+button,
+a,
+[role="button"],
+input[type="button"],
+input[type="submit"] {
+  cursor: url('/assets/cursor-pointer.png') 16 16, pointer;
+}
+
+input[type="text"],
+input[type="number"],
+textarea {
+  cursor: url('/assets/cursor-text.png') 16 16, text;
+}
+
+/* OPTION 2: Built-in crosshair cursor (currently active) */
+/* This works immediately without any image files */
+/* * {
+  cursor: crosshair;
+}
+
+button,
+a,
+[role="button"],
+input[type="button"],
+input[type="submit"] {
+  cursor: pointer;
+}
+
+input[type="text"],
+input[type="number"],
+textarea {
+  cursor: text;
+} */
