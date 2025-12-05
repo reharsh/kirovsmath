@@ -1,6 +1,5 @@
-import React from 'react';
 import { motion } from 'framer-motion';
-import { AlertTriangle, Skull, Activity, ShieldAlert } from 'lucide-react';
+import { Skull, Activity, ShieldAlert } from 'lucide-react';
 
 interface SeizureWarningProps {
   onAccept: () => void;
