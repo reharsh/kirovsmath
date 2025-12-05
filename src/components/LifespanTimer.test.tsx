@@ -9,11 +9,17 @@ describe('LifespanTimer', () => {
     useGameStore.setState({
       score: 0,
       timer: 30,
-      highScore: 0,
-      deathCount: 0,
+      lives: 3,
+      timeLimit: 30,
+      timeLimitSettings: { rapid: 30, grid: 30, essentials: 30 },
+      highScores: { rapid: 0, grid: 0, essentials: 0 },
       isPlaying: false,
+      isPaused: false,
       effectsEnabled: true,
+      audioEnabled: true,
       currentMode: 'menu',
+      startTime: null,
+      problemsSolved: 0,
     });
   });
 

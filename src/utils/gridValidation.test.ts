@@ -118,7 +118,6 @@ describe('Grid Validation Property Tests', () => {
             const solutionKeys = Object.keys(puzzle.solution);
             if (solutionKeys.length > 0) {
               const [firstKey] = solutionKeys;
-              const [row, col] = firstKey.split('-').map(Number);
               const correctValue = puzzle.solution[firstKey];
               const incorrectValue = correctValue === 1 ? 2 : correctValue - 1;
               

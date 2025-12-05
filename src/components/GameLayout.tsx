@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ArrowLeft, ArrowLeftIcon, Menu as MenuIcon } from 'lucide-react';
+import { Menu } from 'lucide-react';
 import { LifespanTimer } from './LifespanTimer';
 import { LivesDisplay } from './LivesDisplay';
 import { FloatingScoreAnimation } from './FloatingScoreAnimation';
@@ -77,7 +77,7 @@ export const GameLayout = ({ children, onReturnToMenu }: GameLayoutProps) => {
             "
             title="Return to Menu"
           >
-            <ArrowLeftIcon className="w-5 h-5" />
+            <Menu className="w-5 h-5" />
           </motion.button>
 
           {/* Lives Display - Center Left */}
